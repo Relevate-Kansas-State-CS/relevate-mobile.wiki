@@ -23,7 +23,7 @@ Security that avoids access in case of abusive relationship (extra pin, etc.)
 Usernames instead of real names (do we ever want a real name to be made?)
 
 
--Feature:
+-Features:
 
 Bookmarks/Saving content
 
