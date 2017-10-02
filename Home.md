@@ -1,5 +1,7 @@
 Welcome to the Relevate Mobile wiki!
 
+[Documentation](https://github.com/Relevate-Kansas-State-CS/relevate-mobile/wiki/Relevate-Mobile-Documentation)
+
 [Initial Features and Requirements](https://github.com/Relevate-Kansas-State-CS/relevate-mobile/wiki/Initial-Features-and-Requirement)
 
 [Relevate Website GitHub Repository](https://github.com/nicjohnson145/relevate-0.2)
