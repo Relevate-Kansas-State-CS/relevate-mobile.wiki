@@ -3,14 +3,16 @@ HTML
 
 AngularJS: https://angularjs.org/
 
+Express (routing): https://expressjs.com/
+
 ### Styling
 CSS
 
 AngularJS Material: https://material.angularjs.org/latest/
 
 ### Testing
-Jasmine: https://jasmine.github.io/
+Jasmine (actual language used in Karma): https://jasmine.github.io/
 
-Karma: https://karma-runner.github.io/1.0/index.html
+Karma (framework): https://karma-runner.github.io/1.0/index.html
 
-Postman: https://www.getpostman.com/
+Postman (server call testing): https://www.getpostman.com/
