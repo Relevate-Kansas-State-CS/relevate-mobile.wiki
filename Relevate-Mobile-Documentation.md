@@ -13,3 +13,7 @@ Users will be able to create an account, like/favorite/bookmark/share media, fol
 As the project develops, we will begin to use the back-end services via Node.js to communicate with a MySQL server from which we'll draw data to populate the mobile app with media. The media will likely reflect much or all of what's available on the Relevate webpage, and should swiftly update itself as contributors make new posts, quizzes, etc. for users to receive and browse.
 
 We currently envision media to be organized through the use of categorized tab-like buttons near the top of the interface. Each tab, such as "Home," "Trending," or "Recent" (possibly more, or customizable tabs in the future) will rely on its own algorithms to determine which media to display for its specific context, with the aim of boosting user-customization in the ways media are presented to them. We also have plans for a search feature which will allow users to more easily locate specific content, sorted by attributes such as article tags or contributors.
+
+## **Auto Documentation**
+
+Auto-Docs can be accessed [here.](https://relevate-kansas-state-cs.github.io/relevate-mobile/index.html)
