@@ -11,7 +11,7 @@ CSS
 AngularJS Material: https://material.angularjs.org/latest/
 
 ### Testing
-Jasmine (actual language used in Karma): https://jasmine.github.io/
+Jasmine (actual language used in Karma): https://jasmine.github.io/; Tutorial: https://howtodoinjava.com/scripting/javascript/jasmine-javascript-unit-testing-tutorial/
 
 Karma (framework): https://karma-runner.github.io/1.0/index.html
 
