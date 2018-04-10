@@ -10,7 +10,7 @@ Profile for contributors (link content they have submitted, about me?, profile p
 
 Interface for contributors to submit their content (articles, quizzes, videos, etc.)
 
-Data must be as anonymous as possible (follow IRB guidelines, send to Relevate team for them to make sure it is gucci)
+Data must be as anonymous as possible (follow IRB guidelines, send to Relevate team for them to make sure it is good)
 
 Way to export data (.csv)
 
